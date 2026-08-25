@@ -1,3 +1,6 @@
+Hi, this is a just a personal small project, thanks for stopping by if you are reading this!
+
+
 # Bluepad32 for ESP32
 
 Supports the different ESP32 chips:
