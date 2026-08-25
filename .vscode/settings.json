@@ -1,0 +1,13 @@
+{
+  "cmake.sourceDirectory": "C:/Users/andyh/bluePad32Project/bluepad32/src/components/cmd_system",
+  "idf.currentSetup": "C:\\esp\\v5.3.5\\esp-idf",
+  "idf.customExtraVars": {},
+  "clangd.path": "C:\\Espressif\\tools\\esp-clang\\esp-20.1.1_20250829\\esp-clang\\bin\\clangd.exe",
+  "clangd.arguments": [
+    "--background-index",
+    "--query-driver=**",
+    "--compile-commands-dir=c:\\Users\\andyh\\bluePad32Project\\build"
+  ],
+  "idf.portWin": "COM3",
+  "idf.monitorPort": "COM3"
+}
